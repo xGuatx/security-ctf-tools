@@ -38,7 +38,7 @@ apt-get install -y \
     foremost
 
 echo -e "\n[*] Installing Python dependencies..."
-pip3 install requests aiohttp
+apt-get install -y python3-requests python3-aiohttp
 
 echo -e "\n[*] Making scripts executable..."
 chmod +x "$(dirname "$0")"/*.sh

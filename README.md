@@ -184,7 +184,10 @@ Checks:
 
 ## Wordlists
 
-### Included Wordlists
+### Expected Layout
+
+Wordlists are not shipped with this repository. `install_tools.sh` creates the empty
+folders; fill them with your own lists or SecLists (below).
 
 ```
 wordlists/
@@ -282,9 +285,6 @@ sudo openvpn /path/to/config.ovpn
 
 # Use Tor for anonymity (when appropriate)
 torify ./tool.sh
-
-# Clear logs
-./clear_logs.sh
 ```
 
 ## Common CTF Categories
